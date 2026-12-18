@@ -1,0 +1,221 @@
+# Dataset validation
+Structural validation passed. Bibliographic and criticism exceptions remain as listed below.
+## Counts
+- goodreadsRecords: 220
+- readRecords: 198
+- excluded: 22
+- uniqueBooks: 202
+- seriesCollections: 16
+- reviewCollections: 159
+- duplicateRecordsMerged: 1
+- omnibusRecordsExpanded: 1
+- missingReadDatesInExport: 96
+- booksWithoutDates: 95
+- missingISBN: 60
+- missingOriginalYear: 1
+- missingSynopsis: 1
+- missingCover: 7
+- booksWithCriticism: 49
+- criticismQuestions: 64
+## Processing decisions
+- Only the exclusive read shelf is included. All other shelves are excluded.
+- The undated 1984 record is merged with the dated edition. Both source IDs are retained.
+- The Narnia omnibus is expanded into seven works in publication order. Prince Caspian is merged with its individual record. The omnibus reading date is inherited by its volumes.
+- Missing dates sort after dated collections.
+- Series groupings cover only works present in the export. Related standalone novellas and companion novels remain separate. The Holly and Bill Hodges sequences are separate collections.
+- UUIDs are deterministic from the frozen namespace and Goodreads ID, with explicit keys for expanded Narnia volumes. Preserve existing IDs and collection names or maintain an ID mapping in future releases.
+- Original publication years and edition identifiers come from the export unless a synthetic omnibus volume is identified. Source records preserve the export titles.
+- Cover files were retrieved from Open Library or the publisher and checked for valid image dimensions. The newest Talisman volume uses publisher artwork after a similarly titled anthology was excluded. Edition-level visual matching was not independently verified for every cover.
+- Criticism is attributed to individual professional assessments or isolated reader opinions. Frequency is not inferred from a single review. Search did not establish actionable criticism for every book.
+- Synopses are original short summaries. The Paradox Trial could not be verified beyond a retailer listing and has no synopsis.
+## Exceptions
+- Other Worlds Than These — no verified criticism
+- The Fountainhead — no ISBN in export
+- We — no ISBN in export
+- Island — no verified criticism
+- Animal Farm — no verified criticism
+- The Paradox Trial — no ISBN in export, no original year, no artwork, no verified synopsis, bibliographic match partial, no verified criticism
+- The Haunting of Hill House — no reading date, no verified criticism
+- Lisey's Story — no verified criticism
+- Gulliver’s Travels — no verified criticism
+- The Lean Startup — no verified criticism
+- Do Androids Dream of Electric Sheep? — no ISBN in export, no verified criticism
+- The Breathing Method — no reading date, no verified criticism
+- Odds On — no ISBN in export, no artwork, no verified criticism
+- Timeline — no verified criticism
+- The Lost World — no verified criticism
+- The Lost Symbol — no verified criticism
+- The Da Vinci Code — no ISBN in export
+- Angels & Demons — no verified criticism
+- The Bone Clocks — no verified criticism
+- Cloud Atlas — no verified criticism
+- Slaughterhouse-Five — no ISBN in export, no verified criticism
+- The Metamorphosis — no verified criticism
+- The Trial — no verified criticism
+- Heart-Shaped Box — no ISBN in export, no verified criticism
+- Horns — no verified criticism
+- The Great Gatsby — no verified criticism
+- The Lost City of Z: A Tale of Deadly Obsession in the Amazon — no ISBN in export, no verified criticism
+- Catch-22 — no verified criticism
+- You Like It Darker — no ISBN in export
+- Anthem — no verified criticism
+- Jimmy Buffett: A Good Life All the Way — no artwork, bibliographic match partial
+- The Picture of Dorian Gray — no verified criticism
+- Stay Awake — no verified criticism
+- Robinson Crusoe — no ISBN in export, no verified criticism
+- The Wager: A Tale of Shipwreck, Mutiny and Murder — bibliographic match partial, no verified criticism
+- Wuthering Heights — no ISBN in export, no artwork, no verified criticism
+- Fahrenheit 451 — no ISBN in export, no verified criticism
+- Harry Potter and the Sorcerer's Stone — no reading date, no verified criticism
+- Fight Club — no verified criticism
+- Charlie and the Chocolate Factory — no verified criticism
+- And Then There Were None — no verified criticism
+- Rhinoceros Success — bibliographic match partial, no verified criticism
+- A Clockwork Orange — no ISBN in export, no verified criticism
+- The Bell Jar — no ISBN in export, no verified criticism
+- 1984 — no verified criticism
+- The Return of the King — no ISBN in export, no verified criticism
+- A Tap on the Window — no verified criticism
+- The Two Towers — no ISBN in export, no verified criticism
+- The Fellowship of the Ring — no ISBN in export, no verified criticism
+- The Hobbit — no ISBN in export, no verified criticism
+- Find You First — no reading date, no verified criticism
+- Blood Sugar — no reading date, no verified criticism
+- Forrest Gump — no reading date, no verified criticism
+- Flowers for Algernon — no reading date, no verified criticism
+- One Flew Over the Cuckoo’s Nest — no ISBN in export, no verified criticism
+- The Andromeda Strain — no verified criticism
+- Project Hail Mary — no verified criticism
+- Ready Player Two — no verified criticism
+- Jurassic Park — no ISBN in export, no verified criticism
+- Dracula — no verified criticism
+- Carmilla — no verified criticism
+- Catching Fire — no reading date, no verified criticism
+- Mockingjay — no reading date, no verified criticism
+- The Hunger Games — no reading date
+- Invasion of the Body Snatchers — no verified criticism
+- The Restaurant at the End of the Universe — no ISBN in export, no verified criticism
+- The Measure — no verified criticism
+- The Hitchhiker's Guide to the Galaxy — no ISBN in export
+- Something Wicked This Way Comes — no verified criticism
+- Fairy Tale — no verified criticism
+- Sharp Objects — no verified criticism
+- Rosemary’s Baby — no verified criticism
+- Acceptance — no verified criticism
+- Annihilation — no reading date, no verified criticism
+- The Gunslinger — no reading date, no ISBN in export
+- Insomnia — no reading date
+- The Long Walk — no reading date, no verified criticism
+- The Tommyknockers — no reading date, no ISBN in export, no verified criticism
+- Rage — no reading date, no verified criticism
+- Cell — no verified criticism
+- Sleeping Beauties — no verified criticism
+- Later — no reading date, no ISBN in export, no verified criticism
+- The Institute — no ISBN in export
+- Into the Wild — no verified criticism
+- Journey to the Centre of the Earth — no verified criticism
+- Treasure Island — no verified criticism
+- Wild: From Lost to Found on the Pacific Crest Trail — no reading date, no verified criticism
+- The Time Machine — no reading date, no ISBN in export, no verified criticism
+- Coraline — no reading date, no verified criticism
+- Gwendy's Final Task — no verified criticism
+- Gwendy's Magic Feather — no verified criticism
+- Billy Summers — no verified criticism
+- Gwendy's Button Box — no verified criticism
+- End of Watch — no verified criticism
+- Finders Keepers — no verified criticism
+- Mr. Mercedes — no verified criticism
+- Joyland — no verified criticism
+- Duma Key — no verified criticism
+- Frankenstein — no verified criticism
+- Blaze — no reading date, no verified criticism
+- The Colorado Kid — no reading date, no verified criticism
+- From a Buick 8 — no reading date
+- Rose Madder — no ISBN in export
+- Thinner — no reading date, no verified criticism
+- Four Past Midnight — no reading date, no ISBN in export
+- Cycle of the Werewolf — no reading date, no verified criticism
+- Christine — no reading date
+- Roadwork — no reading date, no verified criticism
+- Cujo — no reading date, no verified criticism
+- The Running Man — no reading date, no verified criticism
+- Firestarter — no ISBN in export, no verified criticism
+- Different Seasons — no reading date
+- The Body — no reading date, bibliographic match partial, no verified criticism
+- The Amityville Horror — no reading date, no verified criticism
+- Apt Pupil — no reading date, no verified criticism
+- Rita Hayworth and Shawshank Redemption — no reading date, no verified criticism
+- The Mist — no reading date, no ISBN in export, no verified criticism
+- The Regulators — no reading date, no ISBN in export, no verified criticism
+- Desperation — no reading date, no ISBN in export, no verified criticism
+- The Dark Tower — no reading date, no ISBN in export, bibliographic match partial, no verified criticism
+- Lord of the Flies — no reading date, no verified criticism
+- Hearts in Atlantis — no reading date
+- Black House — no reading date
+- The Talisman — no reading date
+- Song of Susannah — no reading date, no verified criticism
+- Wolves of the Calla — no reading date, no verified criticism
+- The Wind Through the Keyhole — no reading date, no ISBN in export
+- Everything's Eventual — no reading date, no verified criticism
+- Wizard and Glass — no reading date, no verified criticism
+- The Eyes of the Dragon — no reading date, no ISBN in export, no verified criticism
+- The Waste Lands — no reading date, no verified criticism
+- The Drawing of the Three — no reading date, no verified criticism
+- Under the Dome — no reading date, no verified criticism
+- The Dead Zone — no reading date, no ISBN in export, no verified criticism
+- The Dark Half — no reading date
+- Alice’s Adventures in Wonderland — no reading date, no ISBN in export, no verified criticism
+- Needful Things — no reading date, no ISBN in export, no verified criticism
+- Dolores Claiborne — no reading date, no verified criticism
+- History of Bourbon — no reading date, no ISBN in export, no artwork, bibliographic match partial, no verified criticism
+- ’Salem’s Lot — no reading date, no verified criticism
+- The Stand — no reading date, no ISBN in export
+- Misery — no reading date
+- Carrie — no reading date, no verified criticism
+- 11/22/63 — no reading date, no verified criticism
+- Pet Sematary — no reading date, no ISBN in export
+- The Shining — no reading date, no verified criticism
+- It — no reading date, bibliographic match partial, no verified criticism
+- The Outsider — no reading date, no verified criticism
+- The Green Mile — no reading date, no verified criticism
+- Gerald's Game — no reading date
+- The Old Man and the Sea — no reading date, no verified criticism
+- Brave New World — no reading date, no verified criticism
+- Harry Potter and the Chamber of Secrets — no reading date, no ISBN in export, no verified criticism
+- Harry Potter and the Prisoner of Azkaban — no reading date, no verified criticism
+- Harry Potter and the Goblet of Fire — no reading date, no verified criticism
+- Harry Potter and the Half-Blood Prince — no reading date, no ISBN in export, no verified criticism
+- Harry Potter and the Order of the Phoenix — no reading date, no ISBN in export, no verified criticism
+- Harry Potter and the Deathly Hallows — no reading date, no ISBN in export, no verified criticism
+- Harry Potter and the Cursed Child: Parts One and Two — no reading date, no verified criticism
+- The Lords of Discipline — no reading date, no verified criticism
+- Doctor Sleep — no reading date, no verified criticism
+- The Lightning Thief — no reading date, no verified criticism
+- Among the Hidden — no reading date, no verified criticism
+- Among the Impostors — no reading date
+- Among the Betrayed — no reading date
+- Hatchet — no reading date, no ISBN in export
+- The Call of the Wild — no reading date, no ISBN in export, no verified criticism
+- The Curious Case of Benjamin Button — no reading date, no verified criticism
+- The Getaway — no reading date, no ISBN in export, no artwork, bibliographic match partial
+- Prince Caspian — no verified criticism
+- The Girl Who Loved Tom Gordon — no reading date, no verified criticism
+- Second Skin — no reading date, no ISBN in export, no artwork, bibliographic match partial
+- Tell Me Lies — no reading date, no ISBN in export, no verified criticism
+- The Catcher in the Rye — no reading date, no verified criticism
+- Angela's Ashes — no reading date, no verified criticism
+- Beloved — no reading date, no ISBN in export, no verified criticism
+- Buried Deep — no reading date, no ISBN in export
+- The Lion, the Witch and the Wardrobe — no ISBN in export, no verified criticism
+- The Voyage of the Dawn Treader — no ISBN in export, no verified criticism
+- The Silver Chair — no ISBN in export, no verified criticism
+- The Horse and His Boy — no ISBN in export, no verified criticism
+- The Magician's Nephew — no ISBN in export, no verified criticism
+- The Last Battle — no ISBN in export, no verified criticism
+## Classification uncertainties
+- The Body is the Penguin graded retelling credited to Robin Waterfield, distinct from King’s original novella.
+- History of Bourbon is an audio course. The Getaway, Second Skin, Tell Me Lies and Buried Deep originated as audio works.
+- The Cursed Child is a stage play grouped with the Harry Potter collection.
+- The Regulators and Desperation are companion novels, retained as separate collections.
+- The Paradox Trial has only a retailer match. Identity and content need further confirmation.
+- Invalid ISBN checksums retained from the export: none.

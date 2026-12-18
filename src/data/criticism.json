@@ -1,0 +1,770 @@
+[
+  {
+    "id": "1864414c-d7e5-5f38-a425-935f21aec81c",
+    "bookId": "7af00e88-a5da-5648-97d9-32b7fd95f833",
+    "topic": "Pacing",
+    "explanation": "The reviewer felt repeated episodes and long speeches slowed the novel.",
+    "question": "Did repeated episodes or speeches slow your reading?",
+    "sources": [
+      "https://www.kirkusreviews.com/book-reviews/ayn-rand/the-fountainhead/"
+    ],
+    "classification": "professional",
+    "frequency": "single assessment"
+  },
+  {
+    "id": "4ca2a0c5-662e-5865-8ee7-869124de11dc",
+    "bookId": "7af00e88-a5da-5648-97d9-32b7fd95f833",
+    "topic": "Didactic dialogue",
+    "explanation": "The reviewer thought the novel made its arguments too explicitly.",
+    "question": "Did the book's arguments ever feel overly didactic?",
+    "sources": [
+      "https://www.kirkusreviews.com/book-reviews/ayn-rand/the-fountainhead/"
+    ],
+    "classification": "professional",
+    "frequency": "single assessment"
+  },
+  {
+    "id": "11820450-33b9-5a4f-9eff-ba4e034f905a",
+    "bookId": "38998a21-ab3c-5683-9d20-d1a491e28137",
+    "topic": "Plot complexity",
+    "explanation": "The reviewer found the plot relatively thin despite the strength of the setting.",
+    "question": "Did the plot feel thin compared with the ideas behind the society?",
+    "sources": [
+      "https://www.kirkusreviews.com/book-reviews/yevgeny-zamyatin/we-zamyatin/"
+    ],
+    "classification": "professional",
+    "frequency": "single assessment"
+  },
+  {
+    "id": "42ffa091-dda4-5fea-ac27-4ceac9131dcb",
+    "bookId": "7471fd83-f70b-5e22-8650-444503985334",
+    "topic": "Character appeal",
+    "explanation": "The reviewer found the rabbits' ideal society less engaging than the action.",
+    "question": "Did the quieter community-building sections engage you as much as the action?",
+    "sources": [
+      "https://www.kirkusreviews.com/book-reviews/richard-adams/watership-down/"
+    ],
+    "classification": "professional",
+    "frequency": "single assessment"
+  },
+  {
+    "id": "19887733-bf89-552d-b1b4-5e81707bf411",
+    "bookId": "2e24f5b0-f3df-57a5-b63a-2da196a4b9a5",
+    "topic": "Characterization",
+    "explanation": "The reviewer found some characters clichéd.",
+    "question": "Did any characters feel clichéd?",
+    "sources": [
+      "https://www.kirkusreviews.com/book-reviews/stephen-king/never-flinch/"
+    ],
+    "classification": "professional",
+    "frequency": "single assessment"
+  },
+  {
+    "id": "b38d9abb-472e-5ecf-b5b7-681c036b33d1",
+    "bookId": "2e24f5b0-f3df-57a5-b63a-2da196a4b9a5",
+    "topic": "Dialogue",
+    "explanation": "The reviewer felt the dialogue sounded familiar and overused.",
+    "question": "Did any dialogue feel stale or formulaic?",
+    "sources": [
+      "https://www.kirkusreviews.com/book-reviews/stephen-king/never-flinch/"
+    ],
+    "classification": "professional",
+    "frequency": "single assessment"
+  },
+  {
+    "id": "466a0def-cba2-5bf7-9948-5f86a5fa6d4b",
+    "bookId": "2e24f5b0-f3df-57a5-b63a-2da196a4b9a5",
+    "topic": "Motivation",
+    "explanation": "The reviewer found the motives both convoluted and simplistic.",
+    "question": "Did the characters' motives feel overcomplicated or underdeveloped?",
+    "sources": [
+      "https://www.kirkusreviews.com/book-reviews/stephen-king/never-flinch/"
+    ],
+    "classification": "professional",
+    "frequency": "single assessment"
+  },
+  {
+    "id": "cf540d84-6dbc-5491-b942-451968cb42be",
+    "bookId": "497b56c5-9cd4-554a-8456-05d93dddd47b",
+    "topic": "Familiar structure",
+    "explanation": "The reviewer judged the adventure formulaic.",
+    "question": "Did the adventure follow a predictable formula?",
+    "sources": [
+      "https://www.kirkusreviews.com/book-reviews/michael-crichton/dragon-teeth-crichton/"
+    ],
+    "classification": "professional",
+    "frequency": "single assessment"
+  },
+  {
+    "id": "7da83bc9-c2ba-544b-b4e7-aa4686aa4e25",
+    "bookId": "bf1f11bd-ee94-542f-b95a-ca63d0760896",
+    "topic": "Uneven stories",
+    "explanation": "The reviewer singled out one story as a weaker entry in the collection.",
+    "question": "Did any story feel noticeably weaker than the others?",
+    "sources": [
+      "https://www.kirkusreviews.com/book-reviews/stephen-king/you-like-it-darker/"
+    ],
+    "classification": "professional",
+    "frequency": "single assessment"
+  },
+  {
+    "id": "efb27cfa-2ba3-5120-943b-8142744b10dd",
+    "bookId": "fd25069d-90df-5afc-a13d-7a3e628bd51b",
+    "topic": "Characterization",
+    "explanation": "The reviewer found the characters bland and insufficiently distinct.",
+    "question": "Did the supporting characters lack individuality?",
+    "sources": [
+      "https://www.kirkusreviews.com/book-reviews/paulo-coelho/the-alchemist/"
+    ],
+    "classification": "professional",
+    "frequency": "single assessment"
+  },
+  {
+    "id": "6addbbd1-665d-57eb-8ef7-7b8e04167f66",
+    "bookId": "fd25069d-90df-5afc-a13d-7a3e628bd51b",
+    "topic": "Moralizing",
+    "explanation": "The reviewer thought the encounters delivered their lessons too insistently.",
+    "question": "Did the book's lessons ever feel too heavily stated?",
+    "sources": [
+      "https://www.kirkusreviews.com/book-reviews/paulo-coelho/the-alchemist/"
+    ],
+    "classification": "professional",
+    "frequency": "single assessment"
+  },
+  {
+    "id": "9be185b5-e672-57db-bd26-617005a85a6c",
+    "bookId": "0471ac95-2c47-5070-9c04-7421d1d5a076",
+    "topic": "Pacing",
+    "explanation": "The reviewer found the wait for Holly to catch up with the reader slow.",
+    "question": "Did the investigation feel slow once you knew more than Holly?",
+    "sources": [
+      "https://www.kirkusreviews.com/book-reviews/stephen-king/holly-king/"
+    ],
+    "classification": "professional",
+    "frequency": "single assessment"
+  },
+  {
+    "id": "9eb6e7fe-635f-5261-9856-78b7b87e37f7",
+    "bookId": "b0976eec-deb4-5def-93fe-a56c16f7bc4f",
+    "topic": "Plot predictability",
+    "explanation": "The reviewer found the caper followed familiar beats with little suspense.",
+    "question": "Could you predict the main turns of the caper?",
+    "sources": [
+      "https://www.kirkusreviews.com/book-reviews/andy-weir/artemis-weir/"
+    ],
+    "classification": "professional",
+    "frequency": "single assessment"
+  },
+  {
+    "id": "174737b1-e2af-5aa0-a8bd-2f645754588e",
+    "bookId": "b0976eec-deb4-5def-93fe-a56c16f7bc4f",
+    "topic": "World-building",
+    "explanation": "The reviewer found much of the lunar setting familiar and underimagined.",
+    "question": "Did the lunar society feel less distinctive than you hoped?",
+    "sources": [
+      "https://www.kirkusreviews.com/book-reviews/andy-weir/artemis-weir/"
+    ],
+    "classification": "professional",
+    "frequency": "single assessment"
+  },
+  {
+    "id": "2b1cad95-6125-53e6-8914-aaf5b3146090",
+    "bookId": "b0976eec-deb4-5def-93fe-a56c16f7bc4f",
+    "topic": "Narrative voice",
+    "explanation": "The reviewer found some of Jazz's gendered dialogue forced.",
+    "question": "Did Jazz's narrative voice ever feel forced?",
+    "sources": [
+      "https://www.kirkusreviews.com/book-reviews/andy-weir/artemis-weir/"
+    ],
+    "classification": "professional",
+    "frequency": "single assessment"
+  },
+  {
+    "id": "3016797f-7894-5621-b217-05a1df64a947",
+    "bookId": "1e44118a-813e-5570-a287-0e03395362fb",
+    "topic": "Action payoff",
+    "explanation": "The reviewer found the clever challenges and final confrontation less exciting than expected.",
+    "question": "Did the challenges or final confrontation lack tension for you?",
+    "sources": [
+      "https://www.kirkusreviews.com/book-reviews/ernest-cline/ready-player-one/"
+    ],
+    "classification": "professional",
+    "frequency": "single assessment"
+  },
+  {
+    "id": "47333ebf-9c6e-5ffb-b058-1591adfb3103",
+    "bookId": "73344eac-b720-5b6c-8609-dbb45abdb624",
+    "topic": "Humor and tension",
+    "explanation": "The reviewer felt the jokes sometimes undercut suspense.",
+    "question": "Did the humor relieve tension at moments that needed suspense?",
+    "sources": [
+      "https://www.kirkusreviews.com/book-reviews/andy-weir/the-martian/"
+    ],
+    "classification": "professional",
+    "frequency": "single assessment"
+  },
+  {
+    "id": "94668674-f993-566b-9029-66683a8b0de7",
+    "bookId": "09662565-9e11-5fbc-ba50-651e45cb7362",
+    "topic": "Climax",
+    "explanation": "The reviewer felt the climax lost some intensity to humor and a secondary plot.",
+    "question": "Did the secondary plot or humor weaken the climax?",
+    "sources": [
+      "https://www.kirkusreviews.com/book-reviews/linwood-barclay/trust-your-eyes/"
+    ],
+    "classification": "professional",
+    "frequency": "single assessment"
+  },
+  {
+    "id": "bc45707a-b717-5cbb-b47b-06d05179198b",
+    "bookId": "c94404db-a328-5426-8ec6-ae4d54c4c6f9",
+    "topic": "Copyediting",
+    "explanation": "The reviewer noted errors in the first printing and later acknowledged their correction.",
+    "question": "If you read the first printing, did editing errors distract you?",
+    "sources": [
+      "https://www.kirkusreviews.com/book-reviews/suzanne-collins/the-hunger-games/"
+    ],
+    "classification": "professional",
+    "frequency": "single assessment"
+  },
+  {
+    "id": "3cedc818-e455-542f-97cf-071933244583",
+    "bookId": "aa4364d7-c71d-51ad-a86a-e17077fb7fca",
+    "topic": "Cultural references",
+    "explanation": "The reviewer suggested some British references might pass U.S. readers by.",
+    "question": "Did unfamiliar cultural references get in the way of the humor?",
+    "sources": [
+      "https://www.kirkusreviews.com/book-reviews/douglas-adams/the-hitchhikers-guide-to-the-galaxy/"
+    ],
+    "classification": "professional",
+    "frequency": "single assessment"
+  },
+  {
+    "id": "bc07a7bf-a41a-5c52-bd5b-5a9c51dabdde",
+    "bookId": "b817c0fe-56f5-52e7-ad11-ab9c8f34f4e2",
+    "topic": "Characterization",
+    "explanation": "The reviewer found the new director less complex than the biologist.",
+    "question": "Did the new viewpoint character feel less developed than the biologist?",
+    "sources": [
+      "https://www.kirkusreviews.com/book-reviews/jeff-vandermeer/authority-vandermeer/"
+    ],
+    "classification": "professional",
+    "frequency": "single assessment"
+  },
+  {
+    "id": "57525836-166d-5bdf-8cd3-8e462883f378",
+    "bookId": "b817c0fe-56f5-52e7-ad11-ab9c8f34f4e2",
+    "topic": "Suspense",
+    "explanation": "The reviewer found the espionage elements comparatively unexciting.",
+    "question": "Did the espionage plot generate enough suspense?",
+    "sources": [
+      "https://www.kirkusreviews.com/book-reviews/jeff-vandermeer/authority-vandermeer/"
+    ],
+    "classification": "professional",
+    "frequency": "single assessment"
+  },
+  {
+    "id": "a5989764-599d-517e-a149-81a32ca1c992",
+    "bookId": "e21ec5d3-2fc8-59c5-be58-27136336480f",
+    "topic": "Exposition",
+    "explanation": "The reviewer found the mystical references heavy and obscure.",
+    "question": "Did the mystical references make the story harder to follow?",
+    "sources": [
+      "https://www.kirkusreviews.com/book-reviews/stephen-king/the-gunslinger-the-dark-tower-book-1/"
+    ],
+    "classification": "professional",
+    "frequency": "single assessment"
+  },
+  {
+    "id": "7db5a64d-e444-5ab7-bb92-243e221fed14",
+    "bookId": "1ba5e8f8-0f09-5780-b60f-b5c71a4ea8b8",
+    "topic": "Length",
+    "explanation": "The reviewer noted the considerable length despite enjoying the mixture of tones.",
+    "question": "Did the novel's length diminish your enjoyment?",
+    "sources": [
+      "https://www.kirkusreviews.com/book-reviews/stephen-king/insomnia/"
+    ],
+    "classification": "professional",
+    "frequency": "single assessment"
+  },
+  {
+    "id": "d2322194-1c54-5770-a4a5-c2b5c29d4675",
+    "bookId": "bb81f5c4-0e1e-5a69-b9d7-28486e30498c",
+    "topic": "Character depth",
+    "explanation": "The reviewer wanted more of Scott's background to explain his kindness.",
+    "question": "Would more of Scott's past have strengthened his characterization?",
+    "sources": [
+      "https://www.kirkusreviews.com/book-reviews/stephen-king/elevation/"
+    ],
+    "classification": "professional",
+    "frequency": "single assessment"
+  },
+  {
+    "id": "1f17cdb2-3440-5187-acc3-06d474794f4c",
+    "bookId": "b3149c22-40d6-57ed-b13d-3df9bafa593b",
+    "topic": "Execution",
+    "explanation": "The reviewer considered the novel a lesser example of King's work.",
+    "question": "Did the premise feel less fully realized than you hoped?",
+    "sources": [
+      "https://www.kirkusreviews.com/book-reviews/stephen-king/the-institute/"
+    ],
+    "classification": "professional",
+    "frequency": "single assessment"
+  },
+  {
+    "id": "e254ed00-396e-5bde-8ac2-ae523291f13d",
+    "bookId": "0e802168-39f5-52c1-8e98-4e72061e646d",
+    "topic": "Diary voice",
+    "explanation": "The reviewer found the diary's detailed dialogue unlike a convincing journal.",
+    "question": "Did the diary entries sound like a believable personal journal?",
+    "sources": [
+      "https://www.kirkusreviews.com/book-reviews/alex-michaelides/the-silent-patient/"
+    ],
+    "classification": "professional",
+    "frequency": "single assessment"
+  },
+  {
+    "id": "8fab976f-e575-5d02-9880-44925051974e",
+    "bookId": "10b030a5-4fed-5836-8851-9974a021be9d",
+    "topic": "Tone",
+    "explanation": "The reviewer noted a more conversational and less frightening approach than earlier King horror.",
+    "question": "Did the talkier approach reduce the horror for you?",
+    "sources": [
+      "https://www.kirkusreviews.com/book-reviews/stephen-king/revival/"
+    ],
+    "classification": "professional",
+    "frequency": "single assessment"
+  },
+  {
+    "id": "f5e57fe2-42b3-5b9c-853e-b4bff5c7a33e",
+    "bookId": "702e7b26-a047-5ad0-945c-9e895ec64dcd",
+    "topic": "Opening",
+    "explanation": "The reviewer found the opening scattered before the strands came together.",
+    "question": "Did the early scenes feel disconnected?",
+    "sources": [
+      "https://www.kirkusreviews.com/book-reviews/stephen-king/dreamcatcher-3/"
+    ],
+    "classification": "professional",
+    "frequency": "single assessment"
+  },
+  {
+    "id": "261782ea-df1a-5887-9e7d-fd0f65182492",
+    "bookId": "381f23f1-98b1-5b2a-802c-0bf7fcd21bc1",
+    "topic": "Philosophical depth",
+    "explanation": "The reviewer found the book's philosophical range limited.",
+    "question": "Did the philosophical ideas feel fully developed?",
+    "sources": [
+      "https://www.kirkusreviews.com/book-reviews/stephen-king/bag-of-bones/"
+    ],
+    "classification": "professional",
+    "frequency": "single assessment"
+  },
+  {
+    "id": "6670c699-2ab2-57dd-abed-67aae62cccc4",
+    "bookId": "0794f2cc-4c68-5ddc-bf7e-62d382001b05",
+    "topic": "Execution",
+    "explanation": "The reviewer found the novel less successful than several earlier King works.",
+    "question": "Did the story deliver on its premise?",
+    "sources": [
+      "https://www.kirkusreviews.com/book-reviews/stephen-king/from-a-buick-8/"
+    ],
+    "classification": "professional",
+    "frequency": "single assessment"
+  },
+  {
+    "id": "42032c11-e6d6-5bf2-a76d-35074c4eef86",
+    "bookId": "20215e8f-6ec6-5960-8c84-577036c051dc",
+    "topic": "Pacing",
+    "explanation": "The reviewer felt the promising opening gave way to excessive padding.",
+    "question": "Did the middle sections feel padded?",
+    "sources": [
+      "https://www.kirkusreviews.com/book-reviews/stephen-king/rose-madder/"
+    ],
+    "classification": "professional",
+    "frequency": "single assessment"
+  },
+  {
+    "id": "0afa5443-3c5e-5c69-ae49-6217f997f63b",
+    "bookId": "20215e8f-6ec6-5960-8c84-577036c051dc",
+    "topic": "Dialogue",
+    "explanation": "The reviewer found some dialogue dull and unconvincing.",
+    "question": "Did the dialogue sound natural to you?",
+    "sources": [
+      "https://www.kirkusreviews.com/book-reviews/stephen-king/rose-madder/"
+    ],
+    "classification": "professional",
+    "frequency": "single assessment"
+  },
+  {
+    "id": "90ed1885-6b39-5b7e-9ba2-ee7709a45ba9",
+    "bookId": "9746a476-345c-5536-ab4b-1e356607aa39",
+    "topic": "Prose economy",
+    "explanation": "The reviewer found the novellas wordy and sentimental despite their strengths.",
+    "question": "Would tighter prose have improved the collection?",
+    "sources": [
+      "https://www.kirkusreviews.com/book-reviews/stephen-king/four-past-midnight/"
+    ],
+    "classification": "professional",
+    "frequency": "single assessment"
+  },
+  {
+    "id": "e36e9a4a-522d-5638-9012-b8f24ad6468b",
+    "bookId": "b05a5796-fe65-593a-9b97-31bca285c61b",
+    "topic": "Length",
+    "explanation": "The reviewer felt the familiar horror premise was stretched too far.",
+    "question": "Did the story need its full length?",
+    "sources": [
+      "https://www.kirkusreviews.com/book-reviews/stephen-king/christine/"
+    ],
+    "classification": "professional",
+    "frequency": "single assessment"
+  },
+  {
+    "id": "604fb91b-e542-50fd-af7b-d5c8dc5e7d5d",
+    "bookId": "4c06762f-0a06-5e4e-8aa5-64904f73310d",
+    "topic": "Pacing",
+    "explanation": "The reviewer found all four novellas overextended.",
+    "question": "Did any novella feel longer than its material warranted?",
+    "sources": [
+      "https://www.kirkusreviews.com/book-reviews/stephen-king/different-seasons/"
+    ],
+    "classification": "professional",
+    "frequency": "single assessment"
+  },
+  {
+    "id": "59981428-a001-5bb0-83de-80785f4ded78",
+    "bookId": "4c06762f-0a06-5e4e-8aa5-64904f73310d",
+    "topic": "Characterization",
+    "explanation": "The reviewer found the characters weakly realized.",
+    "question": "Did the characters feel fully developed?",
+    "sources": [
+      "https://www.kirkusreviews.com/book-reviews/stephen-king/different-seasons/"
+    ],
+    "classification": "professional",
+    "frequency": "single assessment"
+  },
+  {
+    "id": "ebcc37ce-2dff-591f-a470-ae48017e2c82",
+    "bookId": "9cd4e434-c26e-56bd-a74a-591b4555afc3",
+    "topic": "Momentum",
+    "explanation": "The reviewer felt interest diminished as the story tried for greater depth.",
+    "question": "Did the later sections lose momentum for you?",
+    "sources": [
+      "https://www.kirkusreviews.com/book-reviews/stephen-king/black-house/"
+    ],
+    "classification": "professional",
+    "frequency": "single assessment"
+  },
+  {
+    "id": "f61d6d9b-a231-5dae-896d-55bf56d23db8",
+    "bookId": "be215934-b0de-5c2b-9dde-ea26d4f3da70",
+    "topic": "Prose",
+    "explanation": "The reviewer found the fantasy verbose and its philosophy overstated.",
+    "question": "Did the prose or philosophical explanations feel excessive?",
+    "sources": [
+      "https://www.kirkusreviews.com/book-reviews/stephen-king/talisman-3/"
+    ],
+    "classification": "professional",
+    "frequency": "single assessment"
+  },
+  {
+    "id": "5dea9392-b57c-5d8b-be67-858afbc5cdc8",
+    "bookId": "be215934-b0de-5c2b-9dde-ea26d4f3da70",
+    "topic": "References",
+    "explanation": "The reviewer found Jack's wide-ranging pop-culture references implausible for his age.",
+    "question": "Did Jack's cultural references fit his age and experience?",
+    "sources": [
+      "https://www.kirkusreviews.com/book-reviews/stephen-king/talisman-3/"
+    ],
+    "classification": "professional",
+    "frequency": "single assessment"
+  },
+  {
+    "id": "cd0fe299-5fda-5ae2-8b1f-9f3a99a92956",
+    "bookId": "47259169-3063-526a-87c0-d9902e7825bc",
+    "topic": "Execution",
+    "explanation": "The reviewer found this less psychologically gripping than Misery while praising its horror elements.",
+    "question": "Did the psychological conflict feel fully gripping?",
+    "sources": [
+      "https://www.kirkusreviews.com/book-reviews/stephen-king/dark-half/"
+    ],
+    "classification": "professional",
+    "frequency": "single assessment"
+  },
+  {
+    "id": "21c17acc-8c10-5a91-9481-e39da5e017c1",
+    "bookId": "6197134e-b508-50e5-a961-e1110ae8baf3",
+    "topic": "Psychological depth",
+    "explanation": "The reviewer felt the novel lacked the psychological richness of King's best work.",
+    "question": "Would deeper characterization have strengthened the story?",
+    "sources": [
+      "https://www.kirkusreviews.com/book-reviews/stephen-king/misery/"
+    ],
+    "classification": "professional",
+    "frequency": "single assessment"
+  },
+  {
+    "id": "07dd5150-7b45-58a7-bb1d-0cd3bff3f267",
+    "bookId": "3c6a8b0a-92a4-51d3-9097-862134a80515",
+    "topic": "Pacing",
+    "explanation": "The reviewer thought the short-story premise had been stretched into a slow novel.",
+    "question": "Did the premise feel stretched over too many pages?",
+    "sources": [
+      "https://www.kirkusreviews.com/book-reviews/stephen-king/pet-sematary/"
+    ],
+    "classification": "professional",
+    "frequency": "single assessment"
+  },
+  {
+    "id": "1e33703d-6f90-5b5c-9c3f-626f5621f3d7",
+    "bookId": "3c6a8b0a-92a4-51d3-9097-862134a80515",
+    "topic": "Predictability",
+    "explanation": "The reviewer found the turns increasingly predictable.",
+    "question": "Could you anticipate the major turns?",
+    "sources": [
+      "https://www.kirkusreviews.com/book-reviews/stephen-king/pet-sematary/"
+    ],
+    "classification": "professional",
+    "frequency": "single assessment"
+  },
+  {
+    "id": "c04924aa-f877-54b3-9087-bc3284c02eff",
+    "bookId": "3c6a8b0a-92a4-51d3-9097-862134a80515",
+    "topic": "Interior monologue",
+    "explanation": "The reviewer found the characters' internal reflections repetitive.",
+    "question": "Did repeated internal monologues distract you?",
+    "sources": [
+      "https://www.kirkusreviews.com/book-reviews/stephen-king/pet-sematary/"
+    ],
+    "classification": "professional",
+    "frequency": "single assessment"
+  },
+  {
+    "id": "392b2e49-12e9-58c0-878e-3429ead16d0e",
+    "bookId": "159cd01e-f58e-5a59-b0c4-92b1fed2e088",
+    "topic": "Psychological explanation",
+    "explanation": "The reviewer found some of the psychological explanation excessive.",
+    "question": "Did the psychological explanations go further than you needed?",
+    "sources": [
+      "https://www.kirkusreviews.com/book-reviews/stephen-king/geralds-game/"
+    ],
+    "classification": "professional",
+    "frequency": "single assessment"
+  },
+  {
+    "id": "573b102c-aa98-52fc-8cd5-4104432ec110",
+    "bookId": "159cd01e-f58e-5a59-b0c4-92b1fed2e088",
+    "topic": "Ending",
+    "explanation": "The reviewer found the extended anticlimax peculiar.",
+    "question": "Did the final stretch weaken the novel's impact?",
+    "sources": [
+      "https://www.kirkusreviews.com/book-reviews/stephen-king/geralds-game/"
+    ],
+    "classification": "professional",
+    "frequency": "single assessment"
+  },
+  {
+    "id": "055f2f4c-dffb-5fe0-9c1b-219183c6c279",
+    "bookId": "5c161899-abe9-5865-abd8-2efdbc446ce4",
+    "topic": "Opening",
+    "explanation": "The reviewer found the story slow to start before its suspense increased.",
+    "question": "Did the opening take too long to build suspense?",
+    "sources": [
+      "https://www.kirkusreviews.com/book-reviews/margaret-peterson-haddix/among-the-impostors/"
+    ],
+    "classification": "professional",
+    "frequency": "single assessment"
+  },
+  {
+    "id": "5d5e8d19-4b31-504e-8ea3-0f7000d09c85",
+    "bookId": "de7a1706-22a4-54a5-a1da-71924bcf8547",
+    "topic": "Repetition",
+    "explanation": "The reviewer found the pattern of revelations familiar by the third installment.",
+    "question": "Did the revelations repeat the previous books' pattern?",
+    "sources": [
+      "https://www.kirkusreviews.com/book-reviews/margaret-peterson-haddix/among-the-betrayed/"
+    ],
+    "classification": "professional",
+    "frequency": "single assessment"
+  },
+  {
+    "id": "b78f0b29-de6c-5744-a334-1a6a3caae69a",
+    "bookId": "4508f3af-e67f-5e46-a8ea-8f151fed07e8",
+    "topic": "Pacing",
+    "explanation": "One critic found the narrative slow to develop.",
+    "question": "Did the story take too long to build?",
+    "sources": [
+      "https://www.enotes.com/topics/peter-francis-straub/criticism/gene-lyons"
+    ],
+    "classification": "professional",
+    "frequency": "single assessment"
+  },
+  {
+    "id": "fef5ad88-62d1-562e-969e-4fc07de6eb03",
+    "bookId": "4508f3af-e67f-5e46-a8ea-8f151fed07e8",
+    "topic": "Dialogue",
+    "explanation": "A Washington Post reviewer found some later dialogue reminiscent of B movies.",
+    "question": "Did any dialogue feel overly theatrical?",
+    "sources": [
+      "https://www.washingtonpost.com/archive/entertainment/books/1979/04/08/night-crawlers/f378a817-5b42-4775-b297-596b537ecc6f/"
+    ],
+    "classification": "professional",
+    "frequency": "single assessment"
+  },
+  {
+    "id": "07bdba1a-e6e9-55b5-bba5-44a4741eecee",
+    "bookId": "d98a4302-8529-5eef-876e-c6deed4e7dde",
+    "topic": "Plot clarity",
+    "explanation": "The Kirkus assessment found the story derivative and incoherent.",
+    "question": "Did the story feel confusing or derivative?",
+    "sources": [
+      "https://www.kirkusreviews.com/book-reviews/a/peter-straub-7/julia1/"
+    ],
+    "classification": "professional",
+    "frequency": "single assessment"
+  },
+  {
+    "id": "6aa8c5a7-580f-52ac-a9b4-461934fe017f",
+    "bookId": "89d11a0d-de98-5402-9db9-8521dc5b5d0d",
+    "topic": "Predictability",
+    "explanation": "One reader found parts of the short thriller predictable.",
+    "question": "Could you anticipate the main turns?",
+    "sources": [
+      "https://www.goodreads.com/book/show/53299776-the-getaway"
+    ],
+    "classification": "reader",
+    "frequency": "isolated opinion"
+  },
+  {
+    "id": "319f07f4-9cca-5378-83c6-98d8807ab147",
+    "bookId": "e8626d63-8b4b-5730-99df-423bc5645fee",
+    "topic": "Ending",
+    "explanation": "One reader found the ending disappointing.",
+    "question": "Did the ending meet your expectations?",
+    "sources": [
+      "https://www.goodreads.com/book/show/52909677-second-skin"
+    ],
+    "classification": "reader",
+    "frequency": "isolated opinion"
+  },
+  {
+    "id": "0eb98c0f-3b7a-52d7-89b2-d4c3e11c8235",
+    "bookId": "340f16af-6e3f-5565-8ac2-4797edc79579",
+    "topic": "Characterization",
+    "explanation": "One reader found the protagonist too naïve.",
+    "question": "Did the protagonist’s decisions feel believable?",
+    "sources": [
+      "https://splny10.readsquared.com/BookReviewsPublic.aspx"
+    ],
+    "classification": "reader",
+    "frequency": "isolated opinion"
+  },
+  {
+    "id": "4604a465-b04d-511e-89e4-bc244ed14741",
+    "bookId": "340f16af-6e3f-5565-8ac2-4797edc79579",
+    "topic": "Payoff",
+    "explanation": "One reader found the final twist anticlimactic.",
+    "question": "Did the final twist deliver a satisfying payoff?",
+    "sources": [
+      "https://splny10.readsquared.com/BookReviewsPublic.aspx"
+    ],
+    "classification": "reader",
+    "frequency": "isolated opinion"
+  },
+  {
+    "id": "ffb08026-a362-5367-a5e9-2d66eb27c813",
+    "bookId": "f999aac5-59e3-5dd4-8699-7a72100105b1",
+    "topic": "Exposition",
+    "explanation": "The reviewer suggested the mystery eventually explains more than necessary.",
+    "question": "Did the final explanations give you more detail than you needed?",
+    "sources": [
+      "https://www.kirkusreviews.com/book-reviews/dan-brown/the-da-vinci-code/"
+    ],
+    "classification": "professional",
+    "frequency": "single assessment"
+  },
+  {
+    "id": "0712c312-1453-5a27-8d28-1f0dee13f2dc",
+    "bookId": "333b66d8-57ff-5b9c-a7ff-bcd6b0d1f494",
+    "topic": "Source access",
+    "explanation": "The reviewer found the subject largely absent as a direct voice in the biography.",
+    "question": "Did you want more insight directly from Buffett?",
+    "sources": [
+      "https://www.kirkusreviews.com/book-reviews/ryan-white/jimmy-buffett-good-life/"
+    ],
+    "classification": "professional",
+    "frequency": "single assessment"
+  },
+  {
+    "id": "33ba06e7-cab9-548d-941b-40634ea00895",
+    "bookId": "12168f47-5c64-568d-a40c-8c954017467d",
+    "topic": "Plot mechanics",
+    "explanation": "The reviewer found a few details forced despite the sustained suspense.",
+    "question": "Did any plot details feel forced?",
+    "sources": [
+      "https://www.kirkusreviews.com/book-reviews/linwood-barclay/take-your-breath-away/"
+    ],
+    "classification": "professional",
+    "frequency": "single assessment"
+  },
+  {
+    "id": "6a54d7cc-0690-5fcb-98cd-58e56316ac3b",
+    "bookId": "2fdcc124-e66d-5b5c-a22e-79c59fe557ae",
+    "topic": "Symbolism",
+    "explanation": "The reviewer suggested readers less interested in symbolism may find the double meanings demanding.",
+    "question": "Did the symbolic references make the story harder to enjoy?",
+    "sources": [
+      "https://www.kirkusreviews.com/book-reviews/madeline-lengle/wrinkle-time-lengle/"
+    ],
+    "classification": "professional",
+    "frequency": "single assessment"
+  },
+  {
+    "id": "b7b34c63-2ec1-58ef-a035-76acf9a3ce25",
+    "bookId": "547e9ea6-21f1-5f1b-aaa9-af86fbcf4b23",
+    "topic": "Series connections",
+    "explanation": "The reviewer found the crossover elements visually exaggerated for this story.",
+    "question": "Did the connections to the Dark Tower feel out of place?",
+    "sources": [
+      "https://www.kirkusreviews.com/book-reviews/stephen-king/hearts-in-atlantis/"
+    ],
+    "classification": "professional",
+    "frequency": "single assessment"
+  },
+  {
+    "id": "6bceeeae-3ae9-5370-9e33-3eea3d7f0a6d",
+    "bookId": "daca1189-5dda-55a7-aab2-96b53faf8c47",
+    "topic": "Accessibility",
+    "explanation": "The reviewer expected the novel to work better for established fans than for newcomers.",
+    "question": "Would the story make sense to a reader new to the series?",
+    "sources": [
+      "https://www.kirkusreviews.com/book-reviews/stephen-king/wind-through-keyhole/"
+    ],
+    "classification": "professional",
+    "frequency": "single assessment"
+  },
+  {
+    "id": "fe46f766-e08c-544d-8759-a5a40b07e7e2",
+    "bookId": "c00fd310-ab88-5c2b-a574-a2bd92a4d27d",
+    "topic": "Grand themes",
+    "explanation": "The reviewer suggested the novel’s grand ambitions might put off some readers.",
+    "question": "Did the large thematic ambitions feel overdone?",
+    "sources": [
+      "https://www.kirkusreviews.com/book-reviews/stephen-king/the-stand/"
+    ],
+    "classification": "professional",
+    "frequency": "single assessment"
+  },
+  {
+    "id": "cdad8865-bdfa-52dd-8203-78577011a3a0",
+    "bookId": "e28dc164-866b-592f-a4e4-6c89f0539294",
+    "topic": "Backstory",
+    "explanation": "The reviewer found the family secret underdeveloped and only loosely connected to the survival story.",
+    "question": "Did the family backstory add enough to the wilderness narrative?",
+    "sources": [
+      "https://www.kirkusreviews.com/book-reviews/gary-paulsen/hatchet/"
+    ],
+    "classification": "professional",
+    "frequency": "single assessment"
+  }
+]

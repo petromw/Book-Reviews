@@ -1,0 +1,20 @@
+{
+  "goodreadsRecords": 220,
+  "readRecords": 198,
+  "excluded": 22,
+  "uniqueBooks": 202,
+  "seriesCollections": 16,
+  "reviewCollections": 159,
+  "duplicateRecordsMerged": 1,
+  "omnibusRecordsExpanded": 1,
+  "missingReadDatesInExport": 96,
+  "booksWithoutDates": 95,
+  "missingISBN": 60,
+  "missingOriginalYear": 1,
+  "missingSynopsis": 1,
+  "missingCover": 7,
+  "booksWithCriticism": 49,
+  "criticismQuestions": 64,
+  "invalidISBNRecords": [],
+  "structuralErrors": []
+}
