@@ -65,10 +65,114 @@ function buildNav(filter=''){let nav=$('#nav');nav.innerHTML='';let filtered=GRO
 sections.forEach(([label,items])=>{if(!items.length)return;let h=document.createElement('div');h.className='navsection';h.textContent=label;nav.append(h);items.forEach(g=>{let b=document.createElement('button');b.className='navitem'+(GROUPS[current]?.id===g.id?' active':'');b.innerHTML=`<span>${esc(g.name)}</span><small>${g.books.length>1?g.books.length+' books':''}</small>`;b.onclick=()=>{current=GROUPS.indexOf(g);render()};nav.append(b)})})}
 function getCurrentBook(g){let idx=currentVolume[g.id]??0;return g.books[Math.min(idx,g.books.length-1)]}
 function coverUrl(book){return book.isbn?`https://covers.openlibrary.org/b/isbn/${encodeURIComponent(book.isbn)}/L.jpg?default=false`:''}
-async function fetchBookInfo(book, target, note){let url=book.isbn?`https://openlibrary.org/api/books?bibkeys=ISBN:${encodeURIComponent(book.isbn)}&format=json&jscmd=data`:'';let desc='';try{if(url){let d=await fetch(url).then(r=>r.json());let rec=d['ISBN:'+book.isbn];if(rec?.cover?.large)target.src=rec.cover.large;else if(rec?.cover?.medium)target.src=rec.cover.medium;desc=rec?.notes?.value||rec?.notes||''}
-if(!desc){let q=`${book.title} ${book.author}`;let d=await fetch('https://openlibrary.org/search.json?title='+encodeURIComponent(book.title)+'&author='+encodeURIComponent(book.author)+'&limit=3').then(r=>r.json());let doc=d.docs?.[0];desc=doc?.first_sentence?.[0]||doc?.first_sentence||'';if(!target.src||target.src.endsWith('default=false')){if(doc?.cover_i)target.src=`https://covers.openlibrary.org/b/id/${doc.cover_i}-L.jpg`}}
-}catch(e){}
-if(desc){note.textContent='Synopsis from Open Library';let synopsis=document.querySelector('#synopsis');if(synopsis)synopsis.textContent=desc}
+
+async function fetchBookInfo(book, target, note) {
+  const synopsis = document.querySelector('#synopsis');
+
+  note.textContent = 'Looking up book details…';
+
+  const normalize = value =>
+    String(value || '')
+      .toLowerCase()
+      .replace(/[^a-z0-9]/g, '');
+
+  const displaySynopsis = description => {
+    const element = document.createElement('div');
+    element.innerHTML = description;
+    return element.textContent.trim();
+  };
+
+  try {
+    // 1. Google Books
+    const query = encodeURIComponent(
+      `"${book.title}" ${book.author}`
+    );
+
+    const googleResponse = await fetch(
+      `https://www.googleapis.com/books/v1/volumes?q=${query}&maxResults=10`
+    );
+
+    if (!googleResponse.ok) {
+      throw new Error(`Google Books HTTP ${googleResponse.status}`);
+    }
+
+    const googleData = await googleResponse.json();
+
+    const candidates = googleData.items || [];
+
+    const match = candidates.find(item => {
+      const info = item.volumeInfo || {};
+
+      const titleMatches =
+        normalize(info.title) === normalize(book.title);
+
+      const authorMatches = (info.authors || []).some(
+        author => normalize(author) === normalize(book.author)
+      );
+
+      return titleMatches && authorMatches && info.description;
+    });
+
+    if (match) {
+      const info = match.volumeInfo;
+
+      synopsis.textContent = displaySynopsis(info.description);
+      note.textContent = 'Synopsis from Google Books';
+
+      if (info.imageLinks?.thumbnail) {
+        target.src = info.imageLinks.thumbnail.replace(
+          /^http:/,
+          'https:'
+        );
+      }
+
+      return;
+    }
+
+    // 2. Open Library fallback
+    const openLibraryUrl =
+      `https://openlibrary.org/search.json?` +
+      `title=${encodeURIComponent(book.title)}` +
+      `&author=${encodeURIComponent(book.author)}` +
+      `&limit=10`;
+
+    const response = await fetch(openLibraryUrl);
+
+    if (!response.ok) {
+      throw new Error(`Open Library HTTP ${response.status}`);
+    }
+
+    const data = await response.json();
+
+    const doc = (data.docs || []).find(item =>
+      normalize(item.title) === normalize(book.title)
+    );
+
+    const description =
+      doc?.first_sentence?.[0] ||
+      doc?.first_sentence ||
+      doc?.description;
+
+    if (description) {
+      synopsis.textContent = displaySynopsis(
+        typeof description === 'string'
+          ? description
+          : description.value || ''
+      );
+
+      note.textContent = 'Synopsis from Open Library';
+      return;
+    }
+
+    note.textContent =
+      'No synopsis found for this edition.';
+
+  } catch (error) {
+    console.error('Book lookup failed:', error);
+
+    note.textContent =
+      'Unable to retrieve synopsis. Try again later.';
+  }
 }
 
 function hasReview(g){
